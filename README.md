@@ -1,11 +1,19 @@
-> **CultureReset fork of [PapirusDevelopmentTeam/papirus-icon-theme](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme).** Pixel perfect icon theme for Linux.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** GPL-3.0, from upstream. For updates and issues, use [upstream](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[PapirusDevelopmentTeam/papirus-icon-theme](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme)** (default branch `master`). Upstream describes itself as: Pixel perfect icon theme for Linux.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `bf53928` (2026-09-21). Upstream `master` now has 25 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** GPL-3.0, from upstream. For updates and issues, use [upstream](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `bfb3611` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
